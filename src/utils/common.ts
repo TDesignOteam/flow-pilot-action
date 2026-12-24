@@ -465,7 +465,7 @@ function renderChangelog(heading: string, changelogs: Record<string, string[]>) 
   content += `${heading}\n\n`
   keys.forEach((key) => {
     if (key && changelogs[key].length > 1) {
-      content += `- \`${key}\`: \n`
+      content += `- \`${key}\`:\n`
       changelogs[key].forEach((log) => {
         content += `  - ${log}\n`
       })
